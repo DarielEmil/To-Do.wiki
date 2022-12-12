@@ -1,5 +1,5 @@
 
-# :file_folder:Paquete de base de datos  
+# :file_folder:Base de datos  
 
 ### :label:conexiónDB.java
 
